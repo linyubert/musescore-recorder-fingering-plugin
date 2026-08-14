@@ -1,27 +1,42 @@
-# MuseScore 直笛手指編號外掛 (Recorder Fingering Plugin)
+# MuseScore Recorder Fingering Plugin
 
-這是一個專為 MuseScore 設計的外掛，可以自動讀取樂譜中的音符，並在音符下方生成**直式排列的直笛手指編號（巴洛克式指法）**。非常適合台灣的國中小直笛教學、音樂老師備課，或是初學者自學使用。
+A MuseScore plugin that reads every note in a score and prints the matching recorder fingering underneath it, as a vertical column of hole numbers.
 
+Written for recorder teaching in Taiwanese primary and junior high schools, this is one of the teaching tools from **Dato Music Lab** (https://datomusiclab.dpdns.org).
 
-## 📌 功能特色
+## What it does
 
-* **一鍵自動生成：** 無需手動輸入，自動掃描樂譜並標示對應的直笛孔位。
-* **直式排版：** 數字由上而下排列，模擬真實直笛孔位，並自動保留未按住的空孔位置。
-* **巴洛克式指法：** 預設採用最普遍的巴洛克式 (B) 指法（例如 Fa 為 01234 67）。
-* **無重疊防撞：** 使用絕對座標固定，解決 MuseScore 文字容易互相推擠的問題。
+**One click, whole score.** Scans every note and labels the holes — nothing typed by hand.
 
-## 📥 安裝方法
+**Vertical layout.** Numbers run top to bottom, mirroring the physical arrangement of holes on the instrument, and gaps are preserved where a hole is left open. A student can hold the printout next to the recorder and match it position for position.
 
-1. 點擊上方綠色的 `Code` 按鈕，選擇 `Download ZIP` 下載檔案，並解壓縮。
-2. 將裡面的 `.qml` 檔案複製到 MuseScore 的外掛資料夾中：
-   * **Windows:** `C:\Users\你的使用者名稱\Documents\MuseScore3\Plugins` (或 MuseScore4)
-   * **Mac:** `~/Documents/MuseScore3/Plugins`
-3. 重新啟動 MuseScore 軟體。
-4. 在上方選單列選擇 **「外掛 (Plugins)」** -> **「外掛管理員 (Plugin Manager)」**。
-5. 在清單中找到本外掛，將旁邊的框框**打勾**，按下確定。
+**Baroque fingering.** Uses the standard Baroque (B) system by default — for example, `01234 67` for F.
 
-## 🚀 使用方式
+**No collisions.** Text is placed at absolute coordinates, which avoids MuseScore's usual problem of adjacent labels shoving each other out of alignment.
 
-1. 打開你的 MuseScore 樂譜。
-2. 點選上方選單的 **「外掛 (Plugins)」** -> **「直笛手指編號(強制直式)」**。
-3. 瞬間完成！
+## Install
+
+1. Click the green `Code` button above, choose `Download ZIP`, and unzip it.
+2. Copy `高音笛殺手.qml` into your MuseScore plugin folder:
+   - **Windows** — `C:\Users\<username>\Documents\MuseScore3\Plugins` (use the matching folder for MuseScore 4)
+   - **macOS** — `~/Documents/MuseScore3/Plugins`
+3. Restart MuseScore.
+4. Open **Plugins → Plugin Manager**, tick this plugin in the list, and confirm.
+
+## Usage
+
+Open a score and choose **Plugins → 直笛手指編號(強制直式)**. The fingerings appear immediately.
+
+The menu entry is in Chinese because the plugin ships with a Chinese-language interface, matching the classrooms it was written for.
+
+## Related
+
+[MuseScore Zhuyin Plugin](https://github.com/linyubert/musescore-zhuyin-plugin) writes Zhuyin solfège syllables under each note instead — the same idea, for singing rather than fingering.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
+
+## More from Dato Music Lab
+
+Printed fingering charts are where recorder teaching starts; the studio also builds the practice half. Two browser games listen to a recorder through the microphone and detect the pitch in real time — one flies a plane to the right line of the staff, the other slices fruit when the note is correct, with a tuner showing whether the student is sharp or flat. All at **https://datomusiclab.dpdns.org**.
